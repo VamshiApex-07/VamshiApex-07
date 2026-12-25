@@ -29,15 +29,6 @@ const vamsidhar = {
 
 ---
 
-## 🌟 Featured Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| 🤖 **AI Interviewer** | AI-powered mock interview platform | Next.js, Tailwind, tRPC, Better-Auth, Drizzle, Gemini, Judge0, Whisper |
-| 🌌 **3D Portfolio** | Scroll-driven WebGL portfolio site | React, Vite, React Three Fiber, GSAP, Lenis |
-
----
-
 ## 🛠 Tech Stack
 
 <div align="center">
@@ -78,7 +69,7 @@ const vamsidhar = {
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VamshiApex-07&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=VamshiApex-07&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
 </p>
 
 ## 🐍 Contribution Snake
